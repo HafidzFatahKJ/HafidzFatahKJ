@@ -19,4 +19,5 @@ Saya membuat aplikasi web, desktop, Android, dan perangkat kecil berbasis ESP32.
 
 ### Kontak
 
+Website: [hafidzfatahkj.github.io](https://hafidzfatahkj.github.io)<br>
 Instagram: [@zyhapis](https://www.instagram.com/zyhapis)
