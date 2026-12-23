@@ -4,7 +4,7 @@ Saya membuat aplikasi web, desktop, Android, dan perangkat kecil berbasis ESP32.
 
 ## Project
 
-| | |
+| Nama | Isi |
 |---|---|
 | [**AksaraLens**](https://github.com/HafidzFatahKJ/aksaralens) | Membaca tulisan tangan aksara Jawa dengan CNN. PyTorch, FastAPI, React. |
 | [**Istiqomah**](https://github.com/HafidzFatahKJ/istiqomah) | Aplikasi Android untuk habit, ibadah, dan keuangan harian. Flutter. |
