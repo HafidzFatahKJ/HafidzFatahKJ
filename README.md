@@ -1,18 +1,22 @@
-![yantoCarbonara, informatics, building things, quietly.](gambar/banner.png)
+<img src="gambar/banner.svg" width="100%" alt="yantoCarbonara, informatics, building things, quietly.">
 
 Saya membuat aplikasi web, desktop, Android, dan perangkat kecil berbasis ESP32.
 
-## Project
+### Project
 
-| Nama | Isi |
-|---|---|
-| [**AksaraLens**](https://github.com/HafidzFatahKJ/aksaralens) | Membaca tulisan tangan aksara Jawa dengan CNN. PyTorch, FastAPI, React. |
-| [**Istiqomah**](https://github.com/HafidzFatahKJ/istiqomah) | Aplikasi Android untuk habit, ibadah, dan keuangan harian. Flutter. |
-| [**HariKu**](https://github.com/HafidzFatahKJ/hariku) | Aplikasi desktop pencatat kebiasaan dan jadwal. Vue, Laravel, NW.js. |
-| [**Rihlah Quest**](https://github.com/HafidzFatahKJ/rihlah-quest) | Pencatat kebiasaan bergaya game pixel. Vue, Laravel, NW.js. |
-| [**Jam Digital ESP32**](https://github.com/HafidzFatahKJ/jam-digital-esp32) | Jam OLED dengan karakter animasi dan panel web. C++, Alpine.js. |
-| [**Data Penjualan**](https://github.com/HafidzFatahKJ/uts-desktop-vue) | Dasbor satu halaman untuk data transaksi. Vue, Chart.js. |
+<p align="center">
+  <a href="https://github.com/HafidzFatahKJ/aksaralens"><img src="gambar/aksaralens.png" width="49%" alt="AksaraLens: membaca tulisan tangan aksara Jawa. PyTorch, FastAPI, React."></a>
+  <a href="https://github.com/HafidzFatahKJ/istiqomah"><img src="gambar/istiqomah.png" width="49%" alt="Istiqomah: habit, ibadah, dan keuangan harian. Flutter, Android."></a>
+  <a href="https://github.com/HafidzFatahKJ/hariku"><img src="gambar/hariku.png" width="49%" alt="HariKu: pencatat kebiasaan dan jadwal. Vue, Laravel, NW.js."></a>
+  <a href="https://github.com/HafidzFatahKJ/rihlah-quest"><img src="gambar/rihlah-quest.png" width="49%" alt="Rihlah Quest: pencatat kebiasaan bergaya game pixel. Vue, Laravel, NW.js."></a>
+  <a href="https://github.com/HafidzFatahKJ/jam-digital-esp32"><img src="gambar/jam-digital-esp32.png" width="49%" alt="Jam Digital: jam OLED dengan panel web. ESP32, C++, Alpine.js."></a>
+  <a href="https://github.com/HafidzFatahKJ/uts-desktop-vue"><img src="gambar/uts-desktop-vue.png" width="49%" alt="Data Penjualan: dasbor data transaksi. Vue, Chart.js."></a>
+</p>
 
-## Yang saya pakai
+### Teknologi
 
-Python, JavaScript, TypeScript, Dart, PHP, C++, Vue, React, Flutter, Laravel, FastAPI, PyTorch, MySQL
+<img src="gambar/teknologi.png" width="100%" alt="Bahasa: Python, JavaScript, TypeScript, Dart, PHP, C++. Aplikasi: Vue, React, Flutter, Laravel, FastAPI. Data dan alat: PyTorch, MySQL, ESP32, Git.">
+
+### Kontak
+
+Instagram: [@zyhapis](https://www.instagram.com/zyhapis)
