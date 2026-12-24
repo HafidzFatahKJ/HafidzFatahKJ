@@ -19,5 +19,6 @@ Saya membuat aplikasi web, desktop, Android, dan perangkat kecil berbasis ESP32.
 
 ### Kontak
 
+Email: [hafidzfatahkamaluddinjabbar@gmail.com](mailto:hafidzfatahkamaluddinjabbar@gmail.com)<br>
 Website: [hafidzfatahkj.github.io](https://hafidzfatahkj.github.io)<br>
 Instagram: [@zyhapis](https://www.instagram.com/zyhapis)
